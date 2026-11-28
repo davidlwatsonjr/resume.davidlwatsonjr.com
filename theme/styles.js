@@ -3,12 +3,12 @@
 module.exports = `
 :root {
   color-scheme: light;
-  --canvas: #e9eeed;
-  --paper: #fdfcf9;
-  --ink: #192928;
-  --muted: #4c605e;
-  --accent: #126158;
-  --line: #cbd7d3;
+  --canvas: #edf1f7;
+  --paper: #fcfdff;
+  --ink: #1e293a;
+  --muted: #4d5a70;
+  --accent: #284b80;
+  --line: #ccd6e5;
   font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
@@ -44,7 +44,7 @@ a { color: var(--accent); text-underline-offset: .2em; overflow-wrap: anywhere; 
   padding: clamp(1.6rem, 6vw, 4.75rem);
   background: var(--paper);
   border-top: .4rem solid var(--accent);
-  box-shadow: 0 12px 44px #13312a14;
+  box-shadow: 0 12px 44px #16274314;
 }
 .masthead { display: flow-root; padding-bottom: 2.15rem; }
 .portrait {
