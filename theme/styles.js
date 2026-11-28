@@ -117,6 +117,9 @@ h3 { font-size: 1.05rem; line-height: 1.35; }
   :root { font: 10pt/1.24 Arial, sans-serif; }
   body, .resume { background: white; color: black; }
   .toolbar, .portrait { display: none; }
+  .contact li:has(> a[href^="https://github.com/"], > a[href^="https://www.linkedin.com/"]) {
+    display: none;
+  }
   .resume { max-width: none; padding: 0; margin: 0; border: 0; box-shadow: none; }
   .masthead { padding-bottom: 7pt; break-inside: avoid; }
   h1 { font-size: 28pt; letter-spacing: -.02em; }
