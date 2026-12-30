@@ -1,6 +1,13 @@
 {
-  "current": "c3aad072ee45675cf707bfb09029d9901b20e79c",
+  "current": "5d5e9a6213472adba5fc6510e978337c79f4ae5a",
   "snapshots": [
+    {
+      "page": "snapshot-2026-12-29",
+      "date": "2026-12-29",
+      "label": "Snapshot – Dec 29, 2026",
+      "source": "c3aad072ee45675cf707bfb09029d9901b20e79c",
+      "artifacts": "2b54f7d121b43a88df5d21276cd53ed7b027cfd5"
+    },
     {
       "page": "snapshot-2026-12-22",
       "date": "2026-12-22",
